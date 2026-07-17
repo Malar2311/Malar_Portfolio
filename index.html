@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Malar S | Web Developer Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --bg:#020617;--card:#0f172a;--border:#1f2937;
+  --text:#e5e7eb;--muted:#9ca3af;--accent:#3b82f6;
+}
+.light{
+  --bg:#f8fafc;--card:#ffffff;--border:#e5e7eb;
+  --text:#020617;--muted:#475569;--accent:#2563eb;
+}
+*{margin:0;padding:0;box-sizing:border-box;font-family:Inter,sans-serif}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);transition:.3s}
+
+nav{
+  position:fixed;top:0;width:100%;
+  background:rgba(0,0,0,.7);backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--border);z-index:1000
+}
+.navbox{
+  max-width:1100px;margin:auto;padding:16px 20px;
+  display:flex;justify-content:space-between;align-items:center
+}
+nav a{color:var(--muted);text-decoration:none;margin-left:16px;font-size:14px}
+nav a:hover{color:var(--accent)}
+.toggle{cursor:pointer;border:1px solid var(--border);padding:6px 10px;border-radius:8px;font-size:13px}
+
+section{max-width:1100px;margin:auto;padding:100px 20px}
+h1,h2,h3{margin-bottom:12px}
+p,li{color:var(--muted);line-height:1.6}
+
+.hero{text-align:center;padding-top:140px}
+.hero h1{font-size:42px}
+.hero span{color:var(--accent)}
+
+.btn{
+  padding:12px 22px;border-radius:10px;
+  font-size:14px;text-decoration:none;display:inline-block;margin:6px
+}
+.primary{background:var(--accent);color:#fff}
+
+.profile-card{
+  background:var(--card);border:1px solid var(--border);
+  border-radius:20px;padding:26px;display:flex;gap:30px
+}
+.profile-img img{
+  width:160px;height:160px;border-radius:50%;
+  object-fit:cover;border:3px solid var(--accent)
+}
+
+.grid{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:20px;margin-top:30px
+}
+.card{
+  background:var(--card);border:1px solid var(--border);
+  padding:20px;border-radius:16px;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+  overflow:hidden;
+}
+.card:hover{border-color:var(--accent)}
+.card-content {margin-bottom:15px;}
+.project-link {
+  font-size: 13px;
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 600;
+  margin-top: 10px;
+  display: inline-block;
+}
+.project-link:hover {text-decoration: underline;}
+
+/* Styling for Project Screenshots (Handles Horizontal & Vertical cleanly) */
+.project-screenshot-container {
+  width: 100%;
+  height: 200px;
+  margin-top: 15px;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.02);
+}
+.light .project-screenshot-container {
+  background: rgba(0, 0, 0, 0.02);
+}
+.project-screenshot {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  padding: 6px;
+  transition: transform 0.3s ease;
+}
+.card:hover .project-screenshot {
+  transform: scale(1.04);
+}
+
+iframe{width:100%;height:500px;border:none;border-radius:12px}
+
+footer{text-align:center;padding:30px;border-top:1px solid var(--border);color:var(--muted)}
+
+@media(max-width:768px){
+  .profile-card{flex-direction:column;text-align:center}
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<div class="navbox">
+<strong>MALAR S</strong>
+<div>
+<a href="#profile">Profile</a>
+<a href="#education">Education</a>
+<a href="#internship">Internships</a>
+<a href="#resume">Resume</a>
+<a href="#projects">Projects</a>
+<a href="#achievements">Achievements</a>
+<span class="toggle" onclick="toggleTheme()">🌗</span>
+</div>
+</div>
+</nav>
+
+<section class="hero">
+<h1>Hi, I'm <span>Malar S</span></h1>
+<p>
+Web Developer focused on building responsive and scalable web applications using
+HTML, CSS, JavaScript, PHP, MERN stack, and modern databases.
+Driven to solve real-world problems through clean and maintainable code.
+</p>
+</section>
+
+<section id="profile">
+<h2>Profile</h2>
+<div class="profile-card">
+
+<div class="profile-img">
+  <img src="profile.jpg" alt="Malar S Profile Photo">
+</div>
+
+<div>
+<h3>MALAR S</h3>
+<p style="font-size:14px">BE – Computer Science and Engineering</p>
+
+<p>
+Aspiring Software Engineer seeking internship or entry-level opportunities to
+apply web development skills and database knowledge while continuing to learn
+Data Science and AI concepts.
+</p>
+
+<p style="font-size:13px;margin-top:10px">
+📞 +91 8122009311<br>
+📧 <a href="mailto:malarsiva2311@gmail.com">malarsiva2311@gmail.com</a><br>
+🔗 <a href="https://www.linkedin.com/in/malar-s-32611b290" target="_blank">LinkedIn Profile</a><br>
+💻 <a href="https://github.com/Malar2311" target="_blank">GitHub Profile</a>
+</p>
+
+</div>
+</div>
+</section>
+
+<section id="education">
+<h2>Education</h2>
+
+<div class="grid">
+
+<div class="card">
+<div class="card-content">
+<h4>Bachelor of Engineering (B.E.) – Computer Science & Engineering</h4>
+<p>Kumaraguru College of Technology, Coimbatore</p>
+<p>2023 – 2027</p>
+<p><strong>CGPA:</strong> 8.04</p>
+</div>
+</div>
+
+<div class="card">
+<div class="card-content">
+<h4>Higher Secondary Education (HSE)</h4>
+<p>Kamaraj Matriculation Higher Secondary School, Kovilpatti</p>
+<p>2022 – 2023</p>
+<p><strong>Percentage:</strong> 94.3%</p>
+</div>
+</div>
+
+<div class="card">
+<div class="card-content">
+<h4>Secondary School Leaving Certificate (SSLC)</h4>
+<p>Kamaraj Matriculation Higher Secondary School, Kovilpatti</p>
+<p>2020 – 2021</p>
+<p><strong>Status:</strong> Pass</p>
+</div>
+</div>
+
+</div>
+</section>
+
+<section id="internship">
+<h2>Internships & Training</h2>
+
+<div class="grid">
+
+<div class="card">
+<div class="card-content">
+<h4>Frontend Development Intern</h4>
+<p><strong>TechVolt</strong> | June 2025 (7 Days)</p>
+<ul>
+<li>Built responsive UI using HTML, CSS, and JavaScript</li>
+<li>Worked on layouts and basic interactivity</li>
+<li>Improved frontend development workflow understanding</li>
+</ul>
+</div>
+</div>
+
+<div class="card">
+<div class="card-content">
+<h4>Data Science Trainee</h4>
+<p><strong>EduTantr</strong> | July 2025 – September 2025</p>
+<ul>
+<li>Learned Python fundamentals for data analysis</li>
+<li>Worked with datasets for cleaning and visualization</li>
+<li>Applied data-driven problem solving techniques</li>
+</ul>
+</div>
+</div>
+
+</div>
+</section>
+
+<section id="resume">
+<h2>Resume</h2>
+<p>You can download my resume or preview it below.</p>
+
+<a class="btn primary" href="Malar_S_Resume.pdf" download>
+⬇ Download Resume (PDF)
+</a>
+
+<div style="margin-top:20px">
+<iframe src="Malar_S_Resume.pdf"></iframe>
+</div>
+</section>
+
+<section id="projects">
+<h2>Projects</h2>
+
+<div class="grid">
+
+<!-- Project: Kore FRP Portal -->
+<div class="card">
+<div class="card-content">
+<h4>Kore FRP Portal</h4>
+<ul>
+<li>Food ordering web platform featuring streamlined menu selections and a secure checkout pipeline.</li>
+<li>Interactive UI elements designed for an intuitive, user-friendly ordering experience.</li>
+<li>Tech: Figma (UI/UX Design)</li>
+</ul>
+<div class="project-screenshot-container">
+  <img src="kore_portal_screenshot.png" alt="Kore FRP Portal Screenshot" class="project-screenshot">
+</div>
+</div>
+<a href="https://www.figma.com/proto/XT980jlTqPE5hMCk23WQlf/DSS-038-KORE-FRP?node-id=102-516&starting-point-node-id=102%3A516&scaling=scale-down&content-scaling=fixed" target="_blank" class="project-link">🔗 View Figma Prototype</a>
+</div>
+
+<!-- Project: Remainder App -->
+<div class="card">
+<div class="card-content">
+<h4>Remainder App</h4>
+<ul>
+<li>Productivity tool for task management and scheduling.</li>
+<li>Features clean status tracking to distinctively display pending and completed tasks.</li>
+<li>Tech: Figma (UI/UX Design)</li>
+</ul>
+<div class="project-screenshot-container">
+  <img src="remainder_app_screenshot.png" alt="Remainder App Screenshot" class="project-screenshot">
+</div>
+</div>
+<a href="https://www.figma.com/proto/nwytoMwrhNK8VvB4ghk4kN/REMINDER-APP?node-id=1-7&starting-point-node-id=1%3A7" target="_blank" class="project-link">🔗 View Figma Prototype</a>
+</div>
+
+<!-- Project: Server Health Monitoring Dashboard -->
+<div class="card">
+<div class="card-content">
+<h4>Server Health Monitoring Dashboard</h4>
+<ul>
+<li>Developed a real-time monitoring system to track CPU, memory, and disk usage with automated metric collection and system analytics.</li>
+<li>Tech: Python, Flask, Docker, Prometheus, Grafana, Render, GitHub Actions</li>
+</ul>
+</div>
+</div>
+
+<!-- Project: Smart Attendance System -->
+<div class="card">
+<div class="card-content">
+<h4>Smart Attendance System</h4>
+<ul>
+<li>Cloud-based attendance system using AWS services for automated attendance logging and management.</li>
+<li>Tech: AWS Lambda, API Gateway, DynamoDB, S3, Python, HTML</li>
+</ul>
+</div>
+</div>
+
+<!-- Project: Smart Student Success System -->
+<div class="card">
+<div class="card-content">
+<h4>Smart Student Success System</h4>
+<ul>
+<li>Machine learning-based system that analyzes student skills and compares them with job requirements to identify skill gaps.</li>
+<li>Tech: Python, Pandas, NumPy, Scikit-learn (TF-IDF, Cosine Similarity, K-Means Clustering), Flask, HTML5, CSS3</li>
+</ul>
+</div>
+</div>
+
+<!-- Project: COVID-19 Live Tracker Dashboard -->
+<div class="card">
+<div class="card-content">
+<h4>COVID-19 Live Tracker Dashboard</h4>
+<ul>
+<li>Interactive dashboard visualizing live COVID-19 statistics with country-wise insights and analytics via REST APIs.</li>
+<li>Tech: Python, Streamlit, Pandas, Plotly, Requests, Datetime handling</li>
+</ul>
+</div>
+</div>
+
+</div>
+</section>
+
+<!-- Achievements Section -->
+<section id="achievements" style="border-top: 1px solid var(--border); margin-top: 40px;">
+<h2>Achievements</h2>
+<div class="card" style="margin-top: 30px; width: 100%;">
+<div class="card-content">
+<h4>Finalist in Cognizant Hackathon – "SupplySense"</h4>
+<p style="margin-bottom: 10px; font-weight: 600; color: var(--accent);">Predictive Supply Chain Intelligence System</p>
+<ul>
+<li>Built a solution that predicts supply chain disruptions 7–14 days in advance using real-world signals and AI-based risk analysis.</li>
+<li>Developed features to help identify supplier risks, prevent stockouts, and reduce revenue loss caused by delayed decision-making.</li>
+</ul>
+</div>
+</div>
+</section>
+
+<footer>© 2026 Malar S</footer>
+
+<script>
+const body=document.body;
+const savedTheme=localStorage.getItem("theme");
+if(savedTheme==="light") body.classList.add("light");
+function toggleTheme(){
+  body.classList.toggle("light");
+  localStorage.setItem("theme",
+    body.classList.contains("light")?"light":"dark");
+}
+</script>
+
+</body>
+</html>
